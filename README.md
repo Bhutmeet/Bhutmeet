@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I'm Meet Bhut 👋</h1>
+<h3 align="center">Hi, I'm Meet Bhut 👋</h3>
 
-<h3 align="center">Full-Stack Software Engineer · Angular · React · Node.js · TypeScript</h3>
+<p align="center"><strong>Full-Stack Software Engineer · Angular · React · Node.js · TypeScript</strong></p>
 
 ---
 
