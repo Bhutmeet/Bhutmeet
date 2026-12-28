@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Meet Bhut, Full-stack software engineer</title>
+  <desc id="desc">Dark charcoal banner with lilac geometric shapes and a bold name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#161627"/><stop offset="1" stop-color="#222538"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#BFA6F2" opacity=".17"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" rx="20" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="19" fill="none" stroke="#BFA6F2" stroke-opacity=".27" stroke-width="2"/>
+  <rect x="890" y="23" width="285" height="234" rx="14" fill="url(#dots)"/>
+  <circle cx="1015" cy="140" r="68" fill="#C3A8FF"/>
+  <circle cx="1015" cy="140" r="39" fill="#222538"/>
+  <circle cx="1089" cy="71" r="14" fill="#F9DF92"/>
+  <path d="M1089 169v58m-29-29h58" stroke="#F1EAFE" stroke-width="8" stroke-linecap="round"/>
+  <path d="M939 43l16 24-27 4z" fill="#F5A6C7"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="64" y="60" font-size="18" font-weight="700" letter-spacing="4" fill="#C3A8FF">SOFTWARE ENGINEERING / GUJARAT, INDIA</text>
+    <text x="62" y="147" font-size="81" font-weight="800" letter-spacing="-3" fill="#F8F6FF">MEET BHUT<tspan fill="#C3A8FF">.</tspan></text>
+    <text x="64" y="200" font-size="30" font-weight="700" letter-spacing="1.5" fill="#F8F6FF">FULL-STACK SOFTWARE ENGINEER</text>
+    <text x="65" y="237" font-size="19" fill="#D4D6E6">Angular  ·  React  ·  TypeScript  ·  Node.js</text>
+  </g>
+</svg>
