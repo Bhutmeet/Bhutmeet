@@ -1,48 +1,75 @@
-<h1 align="center">Hi, I'm Meet Bhut.</h1>
-<p align="center"><strong>Full-Stack Software Engineer</strong> · Gujarat, India</p>
+<h1 align="center">Hi, I'm Meet Bhut 👋</h1>
+
+<h3 align="center">Full-Stack Software Engineer · Angular · React · Node.js · TypeScript</h3>
+
 <p align="center">
   <a href="https://portfolio-ten-livid-gvvg045oia.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/meet-bhut-/">LinkedIn</a>
 </p>
 
-## About
+---
 
-I'm a software engineer with 3.5 years of experience building and improving web applications. My strongest expertise is in Angular and TypeScript, and I also work with React, Node.js and databases. I enjoy owning features end to end, with a focus on performance, maintainability and the user experience.
+## 👨‍💻 About Me
 
-### Career highlights
+- Full-stack software engineer with **3.5 years of experience** building production web applications.
+- Strongest in **Angular, TypeScript, RxJS and NgRx**, with hands-on experience in React and Node.js.
+- I enjoy developing complete features, from the database and APIs to responsive, accessible interfaces.
+- I care about application performance, reliable architecture, maintainable code and automated testing.
+- Outside of engineering, I enjoy space science, geopolitics, ancient civilizations and science fiction.
 
-<table>
-  <tr>
-    <td align="center" width="33%"><strong>43%</strong><br/>Reduction in planner p75 load time</td>
-    <td align="center" width="34%"><strong>300–400</strong><br/>Backend endpoints modernized</td>
-    <td align="center" width="33%"><strong>320+</strong><br/>Unit tests</td>
-  </tr>
-</table>
+---
 
-## Tech stack
+## 🚀 What I've Built
 
-| Area | Technologies |
-| :--- | :--- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=angular,react,ts,js,tailwind" alt="Angular, React, TypeScript, JavaScript, Tailwind CSS" width="210" /><br/>Angular · React · TypeScript · JavaScript · RxJS · NgRx · Tailwind CSS |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" width="82" /><br/>Node.js · Express · REST APIs · Zod |
-| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase" alt="PostgreSQL, MongoDB, Firebase" width="125" /><br/>PostgreSQL · MongoDB · Firebase · TypeORM |
-| **Engineering** | <img src="https://skillicons.dev/icons?i=git,github,aws" alt="Git, GitHub, AWS" width="125" /><br/>Git · Jasmine · Vitest · Playwright · AWS S3/SES |
+### Scheduling and operations platform
+Developed a scheduling interface used across **44 hotel properties** and improved the planner's p75 load time by **43%**.
 
-## Selected project
+### Backend modernization
+Restructured **300–400 API endpoints** to improve maintainability, validation and separation of concerns in an existing Node.js application.
 
-### [Personal portfolio](https://github.com/Bhutmeet/Portfolio)
+### Frontend reliability and product features
+Delivered complex web interfaces, improved application performance, and contributed **320+ unit tests** to strengthen reliability.
 
-A full-stack portfolio built with Angular, TypeScript, Tailwind CSS and Express, reflecting how I approach application architecture, performance and quality.
+---
 
-- Prerendering, incremental hydration and responsive design
-- Accessible interfaces and light/dark themes
-- Contact API with validation and rate limiting
-- Unit, browser and accessibility tests
+## 🛠 Tech Stack
 
-[**Live website**](https://portfolio-ten-livid-gvvg045oia.vercel.app/) &nbsp;·&nbsp; [**Source code**](https://github.com/Bhutmeet/Portfolio)
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,react,ts,js,nodejs,express,postgres,mongodb,firebase,tailwind,git,aws&amp;perline=6" alt="Angular, React, TypeScript, JavaScript, Node.js, Express, PostgreSQL, MongoDB, Firebase, Tailwind CSS, Git, AWS" width="320" />
+</p>
 
-## Beyond code
+**Frontend**  
+Angular · React · TypeScript · JavaScript · RxJS · NgRx · Angular Material · Tailwind CSS
 
-I'm interested in space science, geopolitics, ancient civilizations and science fiction.
+**Backend**  
+Node.js · Express · REST APIs · Zod
 
-Most of my professional development work lives in private repositories; you'll find my public projects and contribution history below.
+**Databases**  
+PostgreSQL · MongoDB · Firebase · TypeORM
+
+**Testing & Tools**  
+Jasmine · Karma · Vitest · Playwright · Git · AWS S3/SES · Vercel
+
+---
+
+## 💻 Featured Project
+
+### [Personal Portfolio](https://github.com/Bhutmeet/Portfolio)
+
+A full-stack portfolio built with Angular, TypeScript, Tailwind CSS and Express, reflecting my approach to modern web development.
+
+- Prerendering, incremental hydration and responsive design.
+- Light and dark themes, keyboard navigation and reduced-motion support.
+- Contact API with validation, rate limiting and origin checks.
+- Unit, browser and accessibility tests.
+
+[View live website](https://portfolio-ten-livid-gvvg045oia.vercel.app/) · [Explore source code](https://github.com/Bhutmeet/Portfolio)
+
+---
+
+## 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/meet-bhut-/)
+- [Portfolio](https://portfolio-ten-livid-gvvg045oia.vercel.app/)
+
+Most of my professional work is in private repositories. My public project and GitHub contribution history are below.
