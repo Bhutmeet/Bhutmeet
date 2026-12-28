@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Meet Bhut 👋
 
-<!--
-**Bhutmeet/Bhutmeet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Software Engineer | Angular · React · Node.js · TypeScript**
 
-Here are some ideas to get you started:
+I'm a software engineer based in Gujarat, India, with 3.5 years of experience building and improving web applications. I work across the stack, with my deepest experience in Angular, and enjoy taking features from the database to the interface.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**Portfolio ↗**](https://portfolio-ten-livid-gvvg045oia.vercel.app/) · [**LinkedIn ↗**](https://www.linkedin.com/in/meet-bhut-/)
+
+## What I work on
+
+- Responsive, accessible frontend applications and complex user interfaces.
+- Backend APIs, database design and end-to-end product features.
+- Performance optimization, maintainable architecture and automated testing.
+
+## Technical toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | `Angular` · `React` · `TypeScript` · `RxJS` · `NgRx` · `Tailwind CSS` |
+| **Backend** | `Node.js` · `Express` · `REST APIs` · `Zod` |
+| **Data** | `PostgreSQL` · `MongoDB` · `Firebase` · `TypeORM` |
+| **Engineering** | `Git` · `Unit testing` · `Playwright` · `AWS S3/SES` |
+
+## Featured work
+
+### [Personal portfolio ↗](https://portfolio-ten-livid-gvvg045oia.vercel.app/)
+
+My portfolio is a working full-stack application built with Angular, TypeScript, Tailwind CSS and an Express contact API. It includes server-side rendering, responsive layouts, accessible interactions, automated tests and Vercel deployment.
+
+Visit the site to explore my experience, technical skills and approach to building software.
+
+---
+
+*Outside of code, I'm curious about space science, geopolitics, history and science fiction.*
