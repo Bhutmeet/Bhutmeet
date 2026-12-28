@@ -1,4 +1,10 @@
-<h3 align="center">Hi, I'm Meet Bhut 👋</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/greeting-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/greeting-light.svg" />
+    <img src="./assets/greeting-light.svg" width="400" alt="Hi, I'm Meet Bhut 👋" />
+  </picture>
+</p>
 
 <p align="center"><strong>Full-Stack Software Engineer · Angular · React · Node.js · TypeScript</strong></p>
 
