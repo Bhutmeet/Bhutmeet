@@ -71,5 +71,3 @@ A full-stack portfolio built with Angular, TypeScript, Tailwind CSS and Express,
 
 - [LinkedIn](https://www.linkedin.com/in/meet-bhut-/)
 - [Portfolio](https://portfolio-ten-livid-gvvg045oia.vercel.app/)
-
-Most of my professional work is in private repositories. My public project and GitHub contribution history are below.
