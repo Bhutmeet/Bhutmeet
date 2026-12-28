@@ -2,11 +2,6 @@
 
 <h3 align="center">Full-Stack Software Engineer · Angular · React · Node.js · TypeScript</h3>
 
-<p align="center">
-  <a href="https://portfolio-ten-livid-gvvg045oia.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/meet-bhut-/">LinkedIn</a>
-</p>
-
 ---
 
 ## 👨‍💻 About Me
@@ -69,5 +64,7 @@ A full-stack portfolio built with Angular, TypeScript, Tailwind CSS and Express,
 
 ## 📫 Connect With Me
 
-- [LinkedIn](https://www.linkedin.com/in/meet-bhut-/)
-- [Portfolio](https://portfolio-ten-livid-gvvg045oia.vercel.app/)
+<p>
+  <a href="https://www.linkedin.com/in/meet-bhut-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://portfolio-ten-livid-gvvg045oia.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+</p>
