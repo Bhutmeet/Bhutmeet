@@ -3,10 +3,9 @@
     <source media="(prefers-color-scheme: dark)" srcset="./assets/greeting-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/greeting-light.svg" />
     <img src="./assets/greeting-light.svg" width="400" alt="Hi, I'm Meet Bhut 👋" />
-  </picture>
+  </picture><br />
+  <strong>Full-Stack Software Engineer · Angular · React · Node.js · TypeScript</strong>
 </p>
-
-<p align="center"><strong>Full-Stack Software Engineer · Angular · React · Node.js · TypeScript</strong></p>
 
 ---
 
