@@ -63,7 +63,7 @@ A full-stack portfolio built with Angular, TypeScript, Tailwind CSS and Express,
 - Contact API with validation, rate limiting and origin checks.
 - Unit, browser and accessibility tests.
 
-[View live website](https://portfolio-ten-livid-gvvg045oia.vercel.app/) · [Explore source code](https://github.com/Bhutmeet/Portfolio)
+[View live website](https://meetbhut.is-a.dev/) · [Explore source code](https://github.com/Bhutmeet/Portfolio)
 
 ---
 
@@ -71,5 +71,5 @@ A full-stack portfolio built with Angular, TypeScript, Tailwind CSS and Express,
 
 <p>
   <a href="https://www.linkedin.com/in/meet-bhut-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://portfolio-ten-livid-gvvg045oia.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://meetbhut.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-171717?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
 </p>
